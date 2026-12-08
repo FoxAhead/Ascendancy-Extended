@@ -9,12 +9,12 @@
 
 ## Версия игры.
 
-Патч только для версии игры 1.6.10 (оригинальный исполняемый файл ANTAG.EXE).
+Патч только для версии игры 1.6.10 (оригинальный исполняемый файл `ANTAG.EXE`).
 
 Всего известны три версии игры:
-- ASCEND.EXE v   - 1.6
-- PATCH.EXE v    - 1.6.5 (Ascendancy bug patch )
-- ANTAG.EXE v    - 1.6.10 (THE ANTAGONIZER AI Module for Ascendancy )
+- `ASCEND.EXE` v   - 1.6
+- `PATCH.EXE` v    - 1.6.5 (Ascendancy bug patch )
+- `ANTAG.EXE` v    - 1.6.10 (THE ANTAGONIZER AI Module for Ascendancy )
 
 > Для данного проекта взята последняя известная версия (Antagonizer).
 
@@ -26,7 +26,7 @@
 Поместите `ANTAGX.EXE` в каталог игры и запустите его вместо `ANTAG.EXE`
 (в DOSBox или реальном MS-DOS). Сейвы совместимы с оригиналом.
 
-> Рекомендуется использовать DOSBox-X. Это позволит задействовать колесо прокрутки мышки в спиках. Для этого надо задать опцию
+> Рекомендуется использовать DOSBox-X. Это позволит задействовать колесо прокрутки мышки в списках. Для этого надо задать опцию
 > `Mouse wheel movements` - `Convert to PgUp/PgDn keys` (`mouse_wheel_key: 3` в секции [sdl] файла .conf)
 
 ## Возможности
